@@ -1,5 +1,5 @@
 # Library-Management-System
-It is a Libray management system. It enables users to add, search, return, borrow and see all the books form a library.
+It is a Libray Management System. It enables users to add, search, return, borrow and see all the books form a library.
 
 
 <img width="1257" height="920" alt="Screenshot 2026-07-17 215133" src="https://github.com/user-attachments/assets/bd88f07f-3cf2-4c90-bb11-3a59b5527e2e" />
